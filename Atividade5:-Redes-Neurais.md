@@ -1,3 +1,5 @@
+
+
 # Teste 2
 ### 1° Teste
 interações: 1000  
@@ -28,4 +30,9 @@ hidden_layer_sizes=(100),
                     max_iter=50000,
 ![image](https://github.com/user-attachments/assets/db82b7c8-ba6f-425e-adb9-f16a761cbd59)
 
-# Teste 5
+# Arquivo 5
+### 1o teste 
+media de erro:1136.7946887108071  
+desvio padrao: 1051.4832853667733  
+Melhor Erro: 23.85184917959694  
+![image](https://github.com/user-attachments/assets/3629f311-aedc-4103-b045-9ccedd9121f8)
