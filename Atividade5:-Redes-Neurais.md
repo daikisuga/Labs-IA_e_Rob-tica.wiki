@@ -32,6 +32,8 @@ hidden_layer_sizes=(100),
 
 # Arquivo 5
 ### 1o teste 
+Iterações: 7000
+Neuronios e camadas: (100,95,90,85,80)
 media de erro:1136.7946887108071  
 desvio padrao: 1051.4832853667733  
 Melhor Erro: 23.85184917959694  
