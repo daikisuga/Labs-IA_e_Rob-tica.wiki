@@ -14,4 +14,8 @@ interações: 10000
 Neurônios e camadas: (20) 
 # Teste 3
 # Teste 4
+hidden_layer_sizes=(100),
+                    max_iter=50000,
+![image](https://github.com/user-attachments/assets/db82b7c8-ba6f-425e-adb9-f16a761cbd59)
+
 # Teste 5
