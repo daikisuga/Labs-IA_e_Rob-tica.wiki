@@ -35,7 +35,7 @@ Melhor caso:
 ![image](https://github.com/user-attachments/assets/1649e2cc-0039-4fcb-b03e-e220fe9c795a)
 
 ### 2° Teste
-interações: 10000  
+interações: 10.000  
 Neurônios e camadas: (20,20,20)  
 Media: 0.26255  
 Desvio Padrao: 0.00209  
@@ -43,11 +43,13 @@ Melhor caso:
 ![image](https://github.com/user-attachments/assets/ec1911f8-ebdf-43f8-9c01-87e8312a2f26)
 
 ### 3° Teste
-interações: 1000  
-Neurônios e camadas: (20, 15)  
-Média:  
-Desvio padrão:  
+interações: 50.000  
+Neurônios e camadas: (20,20)  
+Media: 0.21783866819468317  
+Desvio Padrao: 0.01246435947925881  
 Melhor caso:
+![image](https://github.com/user-attachments/assets/36af3c94-af86-4829-87c3-88d4ffe35835)  
+
 # Teste 4
 hidden_layer_sizes=(100),
                     max_iter=50000,
