@@ -59,3 +59,11 @@ media de erro:1136.7946887108071
 desvio padrao: 1051.4832853667733  
 Melhor Erro: 23.85184917959694  
 ![image](https://github.com/user-attachments/assets/3629f311-aedc-4103-b045-9ccedd9121f8)
+### 2o teste
+Iterações: 50000  
+Neuronios e camadas: (30,30,30,30,30,30,30,30,30,30,30)  
+media de erro: 2021.696889737556  
+desvio padrao: 1222.9618479470998  
+melhor erro: 12.096141641454865  
+![Screenshot_2461](https://github.com/user-attachments/assets/9789344f-451c-4f6c-9860-cd260b7e8455)
+
