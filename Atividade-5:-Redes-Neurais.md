@@ -35,11 +35,12 @@ Melhor caso:
 ![image](https://github.com/user-attachments/assets/1649e2cc-0039-4fcb-b03e-e220fe9c795a)
 
 ### 2° Teste
-interações: 1000  
-Neurônios e camadas: (20, 15)  
-Média:  
-Desvio padrão:  
-Melhor caso:
+interações: 10000  
+Neurônios e camadas: (20,20,20)  
+Media: 0.26255  
+Desvio Padrao: 0.00209  
+Melhor caso:  
+![image](https://github.com/user-attachments/assets/ec1911f8-ebdf-43f8-9c01-87e8312a2f26)
 
 ### 3° Teste
 interações: 1000  
