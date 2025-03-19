@@ -1,6 +1,5 @@
-
-
 # Teste 2
+
 ### 1° Teste
 interações: 1000  
 Neurônios e camadas: (20, 15)  
@@ -25,6 +24,27 @@ Desvio padrão: 0.001163
 Melhor caso:
 ![{0D36D374-A964-4EEA-9CCF-5CC155DD1C07}](https://github.com/user-attachments/assets/fe203ada-dd78-4d71-96e2-d1611fd1a822)  
 # Teste 3
+
+### 1° Teste
+interações: 1000  
+Neurônios e camadas: (20, 15)  
+Média:  
+Desvio padrão:  
+Melhor caso:
+
+### 2° Teste
+interações: 1000  
+Neurônios e camadas: (20, 15)  
+Média:  
+Desvio padrão:  
+Melhor caso:
+
+### 3° Teste
+interações: 1000  
+Neurônios e camadas: (20, 15)  
+Média:  
+Desvio padrão:  
+Melhor caso:
 # Teste 4
 hidden_layer_sizes=(100),
                     max_iter=50000,
