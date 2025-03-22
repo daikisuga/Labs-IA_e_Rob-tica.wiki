@@ -51,8 +51,11 @@ Melhor caso:
 ![image](https://github.com/user-attachments/assets/36af3c94-af86-4829-87c3-88d4ffe35835)  
 
 # Teste 4
-hidden_layer_sizes=(100),
-                    max_iter=50000,
+interações: 50.000  
+Neurônios e camadas: (20,20)  
+Media: 0.21783866819468317  
+Desvio Padrao: 0.01246435947925881  
+3.8680349189156544
 ![image](https://github.com/user-attachments/assets/db82b7c8-ba6f-425e-adb9-f16a761cbd59)
 
 # Arquivo 5
