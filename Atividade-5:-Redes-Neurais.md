@@ -51,12 +51,13 @@ Melhor caso:
 ![image](https://github.com/user-attachments/assets/36af3c94-af86-4829-87c3-88d4ffe35835)  
 
 # Teste 4
-interações: 50.000  
-Neurônios e camadas: (20,20)  
-Media: 0.21783866819468317  
-Desvio Padrao: 0.01246435947925881  
-3.8680349189156544
-![image](https://github.com/user-attachments/assets/db82b7c8-ba6f-425e-adb9-f16a761cbd59)
+interações: 25.000
+Neurônios e camadas: (100, 90, 80, 70)  
+Media: 718.4721431120558  
+Desvio Padrao: 829.0877641068798  
+Melhor caso:
+![Figure_1_](https://github.com/user-attachments/assets/f3431bca-cf53-4e05-99eb-8262d81a7885)
+
 
 # Arquivo 5
 ### 1o teste 
