@@ -1,4 +1,4 @@
-# Teste 2
+# Arquivo 2
 
 ### 1° Teste
 interações: 10.000  
@@ -24,7 +24,7 @@ Desvio padrão: 0.001163
 Melhor caso:
 ![{0D36D374-A964-4EEA-9CCF-5CC155DD1C07}](https://github.com/user-attachments/assets/fe203ada-dd78-4d71-96e2-d1611fd1a822)  
 
-# Teste 3
+# Arquivo 3
 
 ### 1° Teste
 interações: 10.000  
