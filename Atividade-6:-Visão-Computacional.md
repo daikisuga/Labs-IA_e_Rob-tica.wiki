@@ -3,7 +3,8 @@
 threshold = a/2+120  
 tamanhoKernel = 10
 ### Imagem
-![Figure_1](https://github.com/user-attachments/assets/63886461-1740-4a45-a274-1851832f5048)  
+![Figure_1](https://github.com/user-attachments/assets/9d84eceb-02ef-44d1-b60d-7db7647ed4ad)
+
 ### Passo a Passo
 
 # Avião
