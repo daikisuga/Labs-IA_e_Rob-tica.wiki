@@ -3,6 +3,11 @@
 
 # Girafa
 
+### Código utilizado:
+[contorno.py](https://github.com/daikisuga/Labs-IA_e_Rob-tica/blob/96a265cf8a2d20b0981ceb5c431539e98f5cc2d7/Atv6%20-%20VisaoComp/contorno.py)/
+[contornoFinal.py](https://github.com/daikisuga/Labs-IA_e_Rob-tica/blob/96a265cf8a2d20b0981ceb5c431539e98f5cc2d7/Atv6%20-%20VisaoComp/contornoFinal.py)
+
+
 ### Váriaveis
 threshold = a/2+120  
 tamanhoKernel = 10
