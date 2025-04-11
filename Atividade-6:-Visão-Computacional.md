@@ -18,7 +18,7 @@ threshold = a/2*1.1
 tamanhoKernel = 5  
 
 ### Imagem
-![Figure_2](https://github.com/user-attachments/assets/aff8b514-3c4c-4901-82f4-4e0b04b8cf21)
+![image](https://github.com/user-attachments/assets/1c2721b4-4bb3-457c-af6a-4e457ff45436)
 
 # Satélite
 
