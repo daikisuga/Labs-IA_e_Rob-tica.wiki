@@ -4,7 +4,7 @@
 
 # Girafa
 
-### Váriaveis:
+### Variáveis:
 threshold = a/2+120  
 tamanhoKernel = 10  
 
@@ -13,7 +13,7 @@ tamanhoKernel = 10
 
 # Avião
 
-### Váriaveis
+### Variáveis
 threshold = a/2*1.1  
 tamanhoKernel = 5  
 
@@ -22,19 +22,21 @@ tamanhoKernel = 5
 
 # Satélite
 
-### Váriaveis
-threshold =   
-tamanhoKernel =   
+### Variáveis
+threshold = a/1.2  
+tamanhoKernel = 1  
+img_dilate = 10  
 
 ### Imagem
+![image](https://github.com/user-attachments/assets/cc527629-ef37-45d1-86fe-a2c83420a424)
 
 # Passo-a-passo
-1. 
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
+1. É a imagem normal.
+2. A Imagem é passada para o preto e branco e aplicado o blur.
+3. A Imagem em preto e branco.
+4. As bordas da imagem.
+5. As bordas da imagem com blur.
+6. Realiza o Threshold na imagem.
+7. Melhora a visualização da imagem.
+8. Aplica a dilatação na imagem.
+9. Mostra a imagem final com as bordas dilatadas.
