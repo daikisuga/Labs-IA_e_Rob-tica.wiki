@@ -1,6 +1,6 @@
 # Código
 [Atv6 - VisaoComp](https://github.com/daikisuga/Labs-IA_e_Rob-tica/tree/96a265cf8a2d20b0981ceb5c431539e98f5cc2d7/Atv6%20-%20VisaoComp)  
-[contornoFinal.py](https://github.com/daikisuga/Labs-IA_e_Rob-tica/blob/96a265cf8a2d20b0981ceb5c431539e98f5cc2d7/Atv6%20-%20VisaoComp/)  
+[contornoFinal.py](https://github.com/daikisuga/Labs-IA_e_Rob-tica/blob/96a265cf8a2d20b0981ceb5c431539e98f5cc2d7/Atv6%20-%20VisaoComp/contorno.py)  
 
 # Girafa
 
