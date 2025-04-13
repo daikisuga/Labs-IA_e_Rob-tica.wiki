@@ -32,11 +32,11 @@ img_dilate = 10
 
 # Passo-a-passo
 1. É a imagem normal.
-2. A Imagem é passada para o preto e branco e aplicado o blur.
-3. A Imagem em preto e branco.
+2. A Imagem é passada para o grayscale e aplicado o blur, para facilitar o encontro das bordas.
+3. A Imagem em preto e branco, com o blur removido.
 4. As bordas da imagem.
 5. As bordas da imagem com blur.
 6. Realiza o Threshold na imagem.
 7. Melhora a visualização da imagem.
-8. Aplica a dilatação na imagem.
-9. Mostra a imagem final com as bordas dilatadas.
+8. Aplica a dilatação na imagem, removendo grande concentrações de ruídos.
+9. Mostra a imagem final com as bordas encontradas.
