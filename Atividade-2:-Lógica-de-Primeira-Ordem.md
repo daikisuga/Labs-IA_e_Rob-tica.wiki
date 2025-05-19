@@ -1,5 +1,61 @@
 [Código](https://github.com/daikisuga/Labs-IA_e_Rob-tica/blob/main/Logica1Ordem/swish.pl)  
+## Família:
+```prolog
+progenitor(pietro, joao).
+progenitor(pietro, clara).
+progenitor(pietro, francisco).
+progenitor(pietro, valeria).
+progenitor(pietro, ana).
 
+progenitor(antonita, joao).
+progenitor(antonita, clara).
+progenitor(antonita, francisco).
+progenitor(antonita, valeria).
+progenitor(antonita, ana).
+
+progenitor(ana, helena).
+progenitor(ana, joana).
+
+progenitor(joao, mario).
+
+progenitor(helena, carlos).
+progenitor(mario, carlos).
+
+progenitor(clara, pietro2).
+progenitor(clara, enzo).
+
+progenitor(jacynto, francisca).
+progenitor(jacynto, antonia).
+progenitor(claudia, francisca).
+progenitor(claudia,antonia).
+
+progenitor(luzia, jacynto).
+progenitor(pablo, jacynto).
+```
+## Gênero
+```prolog
+sexo(pietro,masculino).
+sexo(joao,masculino).
+sexo(pietro2,masculino).
+sexo(francisco,masculino).
+sexo(mario,masculino).
+sexo(carlos,masculino).
+sexo(enzo,masculino).
+sexo(jacynto,masculino).
+sexo(pablo,masculino).
+
+sexo(clara,feminino).
+sexo(valeria,feminino).
+sexo(ana,feminino).
+sexo(antonita,feminino).
+sexo(helena,feminino).
+sexo(joana,feminino).
+sexo(clara2,feminino).
+sexo(francisca,feminino).
+sexo(antonia,feminino).
+sexo(claudia,feminino).
+sexo(luzia,feminino).
+```
 ## Relações:
 ```prolog
 % Avó e Avô
